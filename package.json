@@ -1,0 +1,30 @@
+{
+  "name": "@codelegend/email-validator",
+  "version": "1.0.2",
+  "description": "Reusable email validation and disposable domain blocking",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "type": "commonjs",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./disposable-domains.json": "./disposable-domains.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "disposable-domains.json"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "email",
+    "validator",
+    "disposable",
+    "express"
+  ]
+}
